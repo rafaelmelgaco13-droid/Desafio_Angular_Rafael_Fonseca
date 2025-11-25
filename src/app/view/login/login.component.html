@@ -1,0 +1,49 @@
+<div class="login-container">
+
+  <!-- LADO ESQUERDO COM A IMAGEM -->
+  <div class="login-left">
+    <img src="img/ranger.png" alt="Ford Ranger" class="car-img" />
+  </div>
+
+  <!-- LADO DIREITO (FORMULÁRIO) -->
+  <div class="login-right">
+
+    <img src="img/ford.png" alt="Ford Logo" class="ford-logo"/>
+
+    <h2 class="titulo">Boas-vindas</h2>
+
+    <form (ngSubmit)="login()" [formGroup]="form">
+
+      <!-- CAMPO EMAIL -->
+      <div class="campo">
+        <label for="nome">Insira seu email</label>
+        <input type="text" formControlName="nome" name="nome" placeholder="Insira seu email" />
+        <i class="icone-left bi bi-person"></i>
+        <i class="icone-right bi bi-check-circle"></i>
+      </div>
+
+      <!-- CAMPO SENHA -->
+      <div class="campo">
+        <label for="senha">Insira sua senha</label>
+        <input type="password" formControlName="senha" name="senha" placeholder="Insira sua senha" />
+        <i class="icone-left bi bi-lock"></i>
+        <i class="icone-right bi bi-eye"></i>
+      </div>
+
+      <!-- LEMBRAR LOGIN -->
+      <div class="toggle-area">
+        <span>Logar automaticamente</span>
+        <label class="switch">
+          <input type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- BOTÃO ENTRAR -->
+      <button type="submit" class="btn-entrar">Entrar</button>
+
+    </form>
+
+  </div>
+
+</div>

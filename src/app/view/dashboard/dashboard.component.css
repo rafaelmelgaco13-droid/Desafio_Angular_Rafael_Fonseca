@@ -1,0 +1,206 @@
+
+
+    /* ------------------------------- */
+/*       TOPO COM HAMBURGUER       */
+/* ------------------------------- */
+.top-bar {
+  width: 100%;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  background: white;
+  box-shadow: 0 2px 4px #00000020;
+  position: relative;
+  z-index: 10;
+}
+
+.hamburger {
+  font-size: 26px;
+  cursor: pointer;
+  margin-right: 15px;
+  color: #4f4f4f;
+}
+
+.logo {
+  width: 95px;
+}
+
+/* ------------------------------- */
+/*           MENU LATERAL          */
+/* ------------------------------- */
+
+.side-menu {
+  width: 230px;
+  height: 100%;
+  background: white;
+  position: fixed;
+  top: 55px;
+  left: -240px;
+  transition: 0.3s;
+  box-shadow: 3px 0 6px #00000020;
+  z-index: 20;
+}
+
+.side-menu.open {
+  left: 0;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 15px;
+}
+
+.side-menu li {
+  padding: 12px;
+  font-size: 17px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.side-menu li:hover,
+.side-menu li.active {
+  background: #e8efea;
+  color: #0a8a68;
+  font-weight: bold;
+}
+
+    /* LOGO */
+    .logo-area {
+    text-align: center;
+    margin-bottom: 20px;
+    }
+
+    .logo {
+    width: 100px;
+    }
+
+    /* LISTA DO MENU */
+    .side-menu ul {
+    list-style: none;
+    padding: 0;
+    }
+
+    .side-menu ul li {
+    margin: 10px 0;
+    }
+
+    .side-menu ul li a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #444;
+    font-size: 16px;
+    border-left: 4px solid transparent;
+    }
+
+    .side-menu ul li a:hover,
+    .side-menu ul li a.active {
+    background: #e3f5e9;
+    border-left: 4px solid #1f6f5e;
+    color: #1f6f5e;
+    }
+
+
+/* Título */
+.titulo {
+  text-align: center;
+  font-size: 32px;
+  margin-top: -10px;
+  font-weight: bold;
+  color: #003b79;
+}
+
+/* Container geral */
+.dashboard-container {
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Caixa do select */
+.select-box {
+  margin: 20px auto;
+  width: 200px;
+  text-align: left;
+}
+
+.select-box label {
+  font-weight: bold;
+  color: #444;
+}
+
+.select-box select {
+  width: 100%;
+  height: 36px;
+  padding-left: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* Cards de métricas */
+.metricas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  width: 170px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  text-align: center;
+  background: #fafafa;
+}
+
+.card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.valor {
+  font-size: 26px;
+  font-weight: bold;
+  color: #0066cc;
+}
+
+.unidade {
+  font-size: 13px;
+  color: gray;
+}
+
+/* Imagem do carro */
+.carro-container {
+  margin-top: 25px;
+}
+
+.carro-img {
+  width: 420px;
+  max-width: 90%;
+  user-select: none;
+}
+
+/* Tabela */
+.tabela {
+  margin: 30px auto;
+  width: 90%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.tabela th {
+  background: #003b79;
+  color: #fff;
+  padding: 10px;
+  border: 1px solid #003060;
+}
+
+.tabela td {
+  padding: 10px;
+  border: 1px solid #003060;
+}

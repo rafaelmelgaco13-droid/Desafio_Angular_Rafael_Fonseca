@@ -1,0 +1,86 @@
+<div class="">
+
+  <!-- TOPO -->
+  <header class="top-bar">
+    <i class="hamburger" (click)="toggleMenu()">☰</i>
+    <img src="img/ford.png" class="logo" />
+  </header>
+
+  <!-- MENU LATERAL -->
+  <nav class="side-menu" [class.open]="menuAberto">
+    <ul>
+      <li routerLink="/home" routerLinkActive="active">Home</li>
+      <li routerLink="/dashboard" routerLinkActive="active">Dashboard</li>
+    </ul>
+  </nav>
+
+  <!-- OVERLAY -->
+  <div class="overlay" *ngIf="menuAberto" (click)="toggleMenu()"></div>
+
+<!-- Título -->
+<h1 class="titulo">Dashboard FORD</h1>
+
+<!-- Container principal -->
+<div class="dashboard-container">
+
+  <!-- Seleção do veículo -->
+  <div class="select-box">
+    <label>Veículo</label>
+    <select (change)="onVehicleChange($event)">
+        <option *ngFor="let v of vehicles" [value]="v.vehicle">{{ v.vehicle }}</option>
+    </select>
+  </div>
+
+  <!-- Cards de Métricas -->
+  <div class="metricas">
+    <div class="card">
+      <h3>Total de Vendas</h3>
+      <p class="valor">{{ salesTotal }}</p>
+      <span class="unidade">Unid.</span>
+    </div>
+
+    <div class="card">
+      <h3>Conectados</h3>
+      <p class="valor">{{ connectedTotal }}</p>
+      <span class="unidade">Unid.</span>
+    </div>
+
+    <div class="card">
+      <h3>Update Software</h3>
+      <p class="valor">{{ updateTotal }}</p>
+      <span class="unidade">Unid.</span>
+    </div>
+  </div>
+
+  <!-- Imagem do veículo -->
+  <div class="carro-container">
+    <img [src]="carImage" class="carro-img" />
+  </div>
+
+  <!-- Tabela -->
+  <table class="tabela">
+    <thead>
+      <tr>
+        <th>Código - Vin</th>
+        <th>Odômetro</th>
+        <th>Nível de Combustível</th>
+        <th>Status</th>
+        <th>Lat.</th>
+        <th>Long.</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><input [formControl]="vinInput" placeholder="Digite o VIN" /></td>
+
+        <td>{{ vinData?.odometro }} km</td>
+        <td>{{ vinData?.nivelCombustivel }}%</td>
+        <td>{{ vinData?.status }}</td>
+        <td>{{ vinData?.lat }}</td>
+        <td>{{ vinData?.long }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
